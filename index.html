@@ -7,7 +7,14 @@
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
-<body>
+<body> 
+    <script>
+  document.addEventListener( 'wpcf7mailsent', function( event ) {
+    if(event.detail.contactFormId == "1275"){ // Change ID based on form
+			 gtag('event', 'conversion', {'send_to': 'AW-11459656421/YrXWCIP6msodEOX1sdgq'});
+    }
+  }); 
+</script>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P63KBS9"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
